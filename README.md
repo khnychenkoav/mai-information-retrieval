@@ -4,7 +4,7 @@
 
 ## Восстановление на Windows
 
-1. Откройте [Releases](../../releases/latest) и скачайте все части с именами вида «mai-ir-full-2026-11-22.tar.zst.part01», файл «SHA256SUMS.txt» и файл «restore.py». Положите их в одну папку.
+1. Откройте [Releases](https://github.com/khnychenkoav/mai-information-retrieval/releases/tag/backup-2026-11-22) и скачайте все части с именами вида «mai-ir-full-2026-11-22.tar.zst.part01», файл «SHA256SUMS.txt» и файл «restore.py». Положите их в одну папку.
 2. В этой папке выполните команду с Python 3.14 или новее.
 
        python restore.py --destination "C:\Users\User\Documents\MAI-IR-restore"
